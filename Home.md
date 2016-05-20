@@ -1,6 +1,7 @@
 # Wiki Smartgenda
 
-## Comment Installer l'application ?
+##Comment Installer l'application ?
+### Via GitHub
 
 **!!Attention les instructions d'installation ci-dessous ne sont valides que pour une installation sous Android Studio 2.0 minimum!!**
 - 1. Récupérer (cloner) l'application grâce au lien git: `https://github.com/Giyomm/SmartGenda.git`
@@ -9,6 +10,10 @@
 - 4. Veillez à ne pas ajouter les fichiers libs ou .xml proposés au projet.
 - 5. Lancer l'application.
 
+### Via l'APK
+
+Vous pouvez aussi générer l'APK (fichier exécutable) de l'application et le l'exécuter depuis votre SmartPhone.
+- 1. ![](http://hpics.li/1ab2d7a)
 
 ## Comment utiliser l'application ?
 
