@@ -30,3 +30,8 @@ Cette page est un formulaire vous permettant de créer votre évènement. Certai
 - Après avoir choisis une date et une destination vous remarquerez que l'application commencera à récupérer des informations sur la météo. Si tous se passe bien vous verrez la température moyenne et la météo du jour et du lieu de l'évènement s'afficher. Il se peut cependant que la météo ne s'affichent pas. (En effet, nous récupérons les informations d'un site de prévisions ne donnant de prévisions météorologiques que 4 jours en avance. Cette API ne permet pas non plus d'avoir accès à la météo hors métropole française)
 - Vous pourrez également choisir le type de notifications désirez dans la liste éponyme. Si vous le désirez, en appuyant sur le bouton vert "+" à côté de cette liste, vous pourrez vous rendre sur la page pour personnaliser vos notifications.
 - Enfin appuyer sur le bouton sauvegarder pour enregistrer votre évènement.
+
+
+### Page Notifications
+Cette page vous permet de personnalisez vos notifications pour un évènement en cours de création. Sur cette page vous pourrez donner un nom à votre notification, lui choisir une sonnerie, une couleur et bien évidemment choisir les rappels. Certains champs sont cependant obligatoire, notamment le nom de la notification et vous devez au moins choisir 1 rappel pour la notification.
+- Pour valider la création de votre notification, appuyer sur le bouton vert "sauvegarder" en bas de page. Vous reviendrez ainsi sur la page de création d'un évènement et pourrez continuer votre travail.
