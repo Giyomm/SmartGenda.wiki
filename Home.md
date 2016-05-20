@@ -16,7 +16,7 @@ Tout d'abord, veuillez effectuer cette étape sur votre téléphone :
 
 ### Via l'APK
 
-Vous pouvez aussi générer l'APK (fichier exécutable) de l'application et le l'exécuter depuis votre SmartPhone.
+Vous pouvez aussi générer l'APK (fichier exécutable) de l'application et l'exécuter depuis votre SmartPhone.
 - 1. Cliquer sur le bouton qui se trouve dans la ToolBar d'Android Studio (Contient un robot vert et le nom de l'application).
 - 2. Choisir ensuite "Edit Configurations".
 - 3. Cliquer sur le bouton "+" vert qui se trouve en haut à gauche de la fenêtre affichée.
@@ -24,7 +24,7 @@ Vous pouvez aussi générer l'APK (fichier exécutable) de l'application et le l
 - 5. Choisir le module en tant que "Gradle Project".
 - 6. Dans le champs "Tasks", le remplir avec le mot "assemble".
 - 7. Appuyer sur "Ok" et ensuite lancer l'application.
-Vous trouverez ensuite le fichier APK dans ProjectName/app/build/outputs/apk, copiez le dans votre terminal et exécutez le.
+Vous trouverez ensuite le fichier APK dans ProjectName/app/build/outputs/apk, copiez le dans votre téléphone et exécutez le.
 
 ## Comment utiliser l'application ?
 
