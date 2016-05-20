@@ -23,7 +23,7 @@ Sur cette page vous trouverez un calendrier.Vous pourrez naviguer sur celui-ci c
 - Vous remarquerez qu'un jour est surligné en bleu: il s'agit du jour courant. (Les jours passés sont quant à eux grisés)
 - Pour ajouter un événement sur un jour il vous suffit de rester appuyer sur le jour pour lequel vous désirez ajouter un événement. Une pop s'ouvrira alors vous listant tous les événements prévu pour le jour sélectionné. A partir de cette fenêtre vous pourrez mettre à jour, supprimer ou tout simplement ajouter un événement.
 - Vous pouvez également ajouter un événement en appuyant sur le bouton vert marqué d'un "+" en haut à droite de la page.
-- L'encadré gris en haut de la page vous indique le prochain événement à venir.
+- L'encadré gris en haut de la page vous indique le prochain événement à venir. Un bouton "Trajet" sera disponible dans celui-ci. En appuyant dessus, vous serez redirigé vers l'application Google Map qui vous affichera un itinéraire de votre position jusqu'au lieu de l'évènement.
 
 ### Page Événement
 Cette page est un formulaire vous permettant de créer votre événement. Certains champs sont néanmoins obligatoires pour valider la création d'un événement.
