@@ -1,6 +1,10 @@
 # Wiki Smartgenda
 
 ##Comment Installer l'application ?
+
+Tout d'abord, veuillez effectuer cette étape sur votre téléphone : 
+- 1. Allez dans les paramètres, ensuite dans la partie "Sécurité", veuillez cocher la case de "Sources inconnues" pour que votre téléphone autorise l'installation d'une application extérieure.
+
 ### Via GitHub
 
 **!!Attention les instructions d'installation ci-dessous ne sont valides que pour une installation sous Android Studio 2.0 minimum!!**
@@ -13,7 +17,14 @@
 ### Via l'APK
 
 Vous pouvez aussi générer l'APK (fichier exécutable) de l'application et le l'exécuter depuis votre SmartPhone.
-- 1. ![]([URL=http://www.hostingpics.net/viewer.php?id=354529Capture.png][IMG]http://img15.hostingpics.net/thumbs/mini_354529Capture.png[/IMG][/URL])
+- 1. Cliquer sur le bouton qui se trouve dans la ToolBar d'Android Studio (Contient un robot vert et le nom de l'application).
+- 2. Choisir ensuite "Edit Configurations".
+- 3. Cliquer sur le bouton "+" vert qui se trouve en haut à gauche de la fenêtre affichée.
+- 4. Choisir "Gradle".
+- 5. Choisir le module en tant que "Gradle Project".
+- 6. Dans le champs "Tasks", le remplir avec le mot "assemble".
+- 7. Appuyer sur "Ok" et ensuite lancer l'application.
+Vous trouverez ensuite le fichier APK dans ProjectName/app/build/outputs/apk, copiez le dans votre terminal et exécutez le.
 
 ## Comment utiliser l'application ?
 
