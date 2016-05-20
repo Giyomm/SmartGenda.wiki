@@ -3,11 +3,11 @@
 ## Comment Installer l'application ?
 
 **!!Attention les instructions d'installation ci-dessous ne sont valide que pour une installation sous Android Studio 2.0 minimum!!**
--1. Récupérer (cloner) l'application grâce au lien git: `https://github.com/Giyomm/SmartGenda.git`
--2. Dans Android Studio sélection l'option Check our project from Version Control > GitHub
--3. Laissez gradle faire le reste...
--4. Veillez à ne pas ajouter les fichiers libs ou .xml proposés au projet.
--5. Lancer l'application.
+- 1. Récupérer (cloner) l'application grâce au lien git: `https://github.com/Giyomm/SmartGenda.git`
+- 2. Dans Android Studio sélection l'option Check our project from Version Control > GitHub
+- 3. Laissez gradle faire le reste...
+- 4. Veillez à ne pas ajouter les fichiers libs ou .xml proposés au projet.
+- 5. Lancer l'application.
 
 
 ## Comment utiliser l'application ?
