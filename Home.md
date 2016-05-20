@@ -19,3 +19,5 @@ Sur cette page vous trouverez un calendrier.Vous pourrez naviguer sur celui-ci c
 - Vous pouvez également choisir directement le jour, le mois et l'année sur lequel vous rendre en restant appuyer sur le nom du mois. Un Calendrier natif Android s'ouvrira vous permettant ainsi de naviguer plus facilement.
 - Vous remarquerez qu'un jour est surligné en bleu: il s'agit du jour courant. (Les jours passés sont quant à eux grisé)
 - Pour ajouter un évènement sur un jour il vous suffit de rester appuyer sur le jour pour lequel vous désirez ajouter un évènement. Une pop s'ouvrira alors vous listant tous les évènements prévu pour le jour sélectionné. A partir de cette fenêtre vous pourrait mettre à jour, supprimer ou tout simplement ajouter un évènement.
+- Vous pouvez également ajouter un évènement en appuyer sur le bouton vert marqué d'un "+" en haut à droite de la page.
+- L'encadré gris en haut de la page vous indique le prochain évènement à venir.
