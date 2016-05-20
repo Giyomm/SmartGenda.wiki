@@ -13,7 +13,7 @@
 ### Via l'APK
 
 Vous pouvez aussi générer l'APK (fichier exécutable) de l'application et le l'exécuter depuis votre SmartPhone.
-- 1. ![](http://hpics.li/1ab2d7a)
+- 1. ![]([URL=http://www.hostingpics.net/viewer.php?id=354529Capture.png][IMG]http://img15.hostingpics.net/thumbs/mini_354529Capture.png[/IMG][/URL])
 
 ## Comment utiliser l'application ?
 
